@@ -230,7 +230,7 @@ system_ext/lib64/vendor.qti.hardware.data.connection@1.1.so|edb234e41d31c9f00826
 system_ext/lib64/vendor.qti.hardware.data.dynamicdds@1.0.so|007c1b5c79b8e2298ae2ab11ad7bb53ae8fd3c80
 system_ext/lib64/vendor.qti.hardware.data.iwlan@1.0.so|160f8ad491d683b1a41291a9cff0d32e0d0929c2
 system_ext/lib64/vendor.qti.hardware.data.qmi@1.0.so|638e86dd871ebf37517c5f29ce5c65e95f36ffdf
-vendor/app/CneApp/CneApp.apk|c6cc677ff82cab39e4029c7d6419ab6e7783eca5
+vendor/app/CneApp/CneApp.apk;REQUIRED=CneApp.libvndfwk_detect_jni.qti_symlink|c6cc677ff82cab39e4029c7d6419ab6e7783eca5
 vendor/app/IWlanService/IWlanService.apk|92168bf713f66a400122e7357f981be106cde39e
 vendor/bin/cnd|a2c8edcbcc58dbe0092cd38efd0f5540ee5530e4
 vendor/etc/cne/profileSlm.xml|947917691684584b7e2ddf3588cd6f8e99f3804f
