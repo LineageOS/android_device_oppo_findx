@@ -95,6 +95,8 @@ PRODUCT_PACKAGES += \
     sound_trigger.primary.sdm845 \
     audio.r_submix.default \
     audio.usb.default \
+    libaudioroute.vendor \
+    libprocessgroup.vendor \
     liba2dpoffload \
     libsndmonitor \
     libcomprcapture \
@@ -250,7 +252,8 @@ PRODUCT_COPY_FILES += \
 
 # Gatekeeper
 PRODUCT_PACKAGES += \
-    android.hardware.gatekeeper@1.0.vendor
+    android.hardware.gatekeeper@1.0.vendor \
+    libion.vendor
 
 # Health
 PRODUCT_PACKAGES += \
@@ -264,6 +267,7 @@ PRODUCT_PACKAGES += \
     android.hidl.base@1.0 \
     android.hidl.base@1.0.vendor \
     android.hidl.memory@1.0.vendor \
+    libhidlmemory.vendor \
     libhidltransport \
     libhidltransport.vendor \
     libhwbinder \
@@ -394,7 +398,8 @@ PRODUCT_PACKAGES += \
     libjson \
     libprotobuf-cpp-full \
     librmnetctl \
-    libxml2
+    libxml2 \
+    libsqlite.vendor:64
 
 # RenderScript
 PRODUCT_PACKAGES += \
