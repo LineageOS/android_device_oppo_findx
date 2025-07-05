@@ -81,10 +81,6 @@ AB_OTA_PARTITIONS += \
 PRODUCT_PACKAGES += \
     AntHalService
 
-# AID/fs configs
-PRODUCT_PACKAGES += \
-    fs_config_files
-
 # Audio
 PRODUCT_PACKAGES += \
     android.hardware.audio@7.1-impl:32 \
