@@ -81,6 +81,8 @@ blob_fixups: blob_fixups_user_type = {
         .remove_needed('libstface_fd_api.so')
         .binary_regex_replace(rb'#{60}\n# SenseTime License[^\x00]{2034}', b'\x00' * 2114)
         .binary_regex_replace(rb'#{60}# SenseTime License[^\x00]{1959}', b'\x00' * 2038),
+    'vendor/lib64/libvidhance.so': blob_fixup()
+        .add_needed('libcomparetf2_shim.so'),
     ('vendor/lib64/libwvhidl.so', 'vendor/lib64/mediadrm/libwvdrmengine.so'): blob_fixup()
         .add_needed('libcrypto_shim.so'),
     'vendor/lib64/hw/camera.qcom.so': blob_fixup()
