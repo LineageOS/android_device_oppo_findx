@@ -211,11 +211,11 @@
     },
 	{
       "Name": "DoubleTapToWakeEnable",
-      "Path": "/proc/touchscreen/wake_gesture",
+      "Path": "/proc/touchpanel/double_tap_enable",
       "Values": [
         "1",
         "0"
-      ],
+      ]
     },
     {
       "Name": "PMQoSCpuDmaLatency",
