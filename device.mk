@@ -145,6 +145,7 @@ PRODUCT_PACKAGES += \
     libdng_sdk.vendor \
     libgui_shim \
     libui_shim.vendor \
+    vendor.oplus.hardware.commondcs@1.0.vendor \
     vendor.qti.hardware.camera.device@1.0.vendor
 
 # Common init scripts
@@ -355,6 +356,7 @@ PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/google/interfaces \
     hardware/google/pixel \
+    hardware/oplus \
     vendor/qcom/opensource/usb/etc \
     hardware/lineage/interfaces/power-libperfmgr \
     hardware/qcom-caf/common/libqti-perfd-client

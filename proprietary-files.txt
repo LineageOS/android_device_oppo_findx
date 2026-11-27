@@ -203,7 +203,6 @@ vendor/lib64/libopposfr.so
 vendor/lib64/libswregistrationalgo.so
 vendor/lib64/libvidhance.so
 vendor/lib64/qcom.camera.log.so
-vendor/lib64/vendor.oplus.hardware.commondcs@1.0.so
 vendor/lib64/vendor.oppo.hardware.camera.oppoAlgoProcessService@1.0.so
 
 # CNE - from PNX - PNX_00WW_FIH-user-11-RKQ1.200906.002-00WW_6_21F-release-keys
