@@ -7,7 +7,11 @@
 # Light sensor
 /sys/devices/virtual/light/light(/.*)?                                                                 u:object_r:sysfs_light_sensor:s0
 
+# Devices
+/dev/oplus_display                                                                                     u:object_r:graphics_device:s0
+
 # HALs
+/(vendor|system/vendor)/bin/hw/vendor\.lineage\.livedisplay-service\.oplus                             u:object_r:hal_lineage_livedisplay_qti_exec:s0
 /vendor/bin/hw/android\.hardware\.neuralnetworks@1\.3-service-qti                                      u:object_r:hal_neuralnetworks_default_exec:s0
 
 # Persist files
