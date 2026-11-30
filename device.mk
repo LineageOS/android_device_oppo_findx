@@ -145,7 +145,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.camera.device@1.0.vendor
 
 PRODUCT_PACKAGES += \
-    OnePlusCameraHelper
+    OppoCameraHelper
 
 # Common init scripts
 PRODUCT_PACKAGES += \
