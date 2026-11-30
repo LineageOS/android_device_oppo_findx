@@ -144,6 +144,9 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.commondcs@1.0.vendor \
     vendor.qti.hardware.camera.device@1.0.vendor
 
+PRODUCT_PACKAGES += \
+    OnePlusCameraHelper
+
 # Common init scripts
 PRODUCT_PACKAGES += \
     init.qcom.early_boot.sh \
