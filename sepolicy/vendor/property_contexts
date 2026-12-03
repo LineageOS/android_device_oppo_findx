@@ -34,3 +34,8 @@ persist.sensor.sardisable  u:object_r:sensors_prop:s0
 # Thermal
 persist.sys.thermal.       u:object_r:thermal_engine_prop:s0
 sys.thermal.               u:object_r:thermal_engine_prop:s0
+
+# Face unlock
+oppo.face.structurelight.   u:object_r:vendor_face_oplus_prop:s0
+persist.oppo.android.face.  u:object_r:vendor_face_oplus_prop:s0
+persist.vendor.oppo.face.   u:object_r:vendor_face_oplus_prop:s0
