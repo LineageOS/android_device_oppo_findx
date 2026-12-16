@@ -169,7 +169,7 @@ vendor/lib64/camera/com.qti.tuned.sunny_imx519.bin
 vendor/lib64/camera/com.qti.tuned.sunny_imx576.bin
 
 # Camera hal
-vendor/lib64/hw/camera.qcom.so
+vendor/lib64/hw/camera.qcom.so|d66af641ad85445f6a730046eaa487fc239b1076|3edcbf35c8948a99e95fa0cc6f61eda48da41619
 vendor/lib64/hw/com.qti.chi.override.so
 
 # Camera firmware
@@ -185,7 +185,7 @@ vendor/lib64/libPolarrRender.so
 vendor/lib64/libSonyIMX471RmscLibrary.so
 vendor/lib64/libarcsoft_lensstaindetection.so
 vendor/lib64/libbokehclient.so
-vendor/lib64/libcamera_core_hwi.so
+vendor/lib64/libcamera_core_hwi.so|fccbc8fe52b967113b1c28dc3063d094cb4be672|b6913a5268f77dbc4d6577010d9cc93d3c2972a2
 vendor/lib64/libcamera_nn_stub.so
 vendor/lib64/libcamxfdalgov7.so
 vendor/lib64/libcamxfdengine.so
