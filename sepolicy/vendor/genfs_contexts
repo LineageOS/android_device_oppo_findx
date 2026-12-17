@@ -12,6 +12,7 @@ genfscon proc /touchpanel/double_tap_enable_indep     u:object_r:sysfs_touchpane
 
 genfscon sysfs /devices/platform/soc/ae00000.qcom,mdss_mdp/idle_state          u:object_r:sysfs_graphics:s0
 genfscon sysfs /devices/platform/soc/a88000.i2c/i2c-0/0-0061/power_supply/wireless/type u:object_r:sysfs_wireless_supply:s0
+genfscon sysfs /devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-02/c440000.qcom,spmi:qcom,pmi8998@2:qcom,qpnp-smb2/power_supply/ac u:object_r:sysfs_battery_supply:s0
 
 genfscon sysfs /devices/platform/vendor/vendor:extcon_usb                      u:object_r:sysfs_extcon:s0
 
