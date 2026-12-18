@@ -275,7 +275,7 @@ blob_fixups: blob_fixups_user_type = {
             b'/mnt/vendor/opporeserve/face_model_tee'.ljust(43, b'\x00'),
         ),
     'odm/lib64/libcalib_param_parser.so': blob_fixup()
-        .binary_regex_replace(rb'libstdc\+\+\.so\x00', b'libc.so\x00\x00\x00\x00\x00\x00'),
+        .replace_needed('libstdc++.so', 'libc.so'),
     'system_ext/lib64/libantradio.so': blob_fixup()
         .add_needed('libnativehelper_shim.so'),
     'system_ext/lib64/lib-imsvideocodec.so': blob_fixup()
